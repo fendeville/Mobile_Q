@@ -1,0 +1,6 @@
+{
+  "name": "Flash_Q",
+  "description": "Kumba's fastest and most beautiful customer-friendly bank queuing app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
